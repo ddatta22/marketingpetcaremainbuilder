@@ -4,7 +4,6 @@ import React, { useState, useEffect } from 'react';
 import { Star } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import SmartHeading from '../ui/SmartHeading';
-import { Spotlight } from '../ui/Spotlight';
 import AutoMaskImage from './AutoMaskImage';
 
 export default function HeroSection({ data }: { data: any }) {
@@ -52,33 +51,7 @@ export default function HeroSection({ data }: { data: any }) {
                     style={{ backgroundColor: data.image?.imagecolor, opacity: 0.6 }} 
                 />
             </div>
-
-            {/* ✨ SPOTLIGHTS */}
-            <div className="pointer-events-none absolute inset-0 z-[1] overflow-hidden">
-                <Spotlight
-                    id="spot-1"
-                    className="-top-10 -left-10 md:-top-10 md:left-0"
-                    fill="#FEFFF6"
-                    opacity={0.55}
-                    delay="0.5s"
-                />
-                <Spotlight
-                    id="spot-2"
-                    className="top-0 left-10 md:top-10 md:left-40"
-                    fill="#FEFFF6"
-                    opacity={0.45}
-                    delay="1s"
-                />
-                <Spotlight
-                    id="spot-3"
-                    className="top-20 -left-32 md:top-40 md:left-10"
-                    fill="#FEFFF6"
-                    opacity={0.4}
-                    delay="1.5s"
-                />
-            </div>
-
-            {/* 🔥 DESKTOP IMAGE */}
+            
             {data.image?.src && (
                 <AutoMaskImage
                     src={data.image.src}
