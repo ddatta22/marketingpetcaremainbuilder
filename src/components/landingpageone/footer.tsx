@@ -166,7 +166,22 @@ export default function Footer({ data }: { data: any }) {
                                 </div>
                             )}
 
-                            {hasMap && (
+                            {hasMap ? (
+                                <div className="relative w-full h-[300px] bg-slate-100 rounded-2xl overflow-hidden border border-black/5 shadow-sm hover:shadow-md transition-shadow">
+                                    <div className="absolute inset-0 flex items-center justify-center text-gray-400 text-sm">Loading map...</div>
+                                    <iframe
+                                        src={info.mapEmbedUrl}
+                                        title="Location Map"
+                                        width="100%"
+                                        height="100%"
+                                        style={{ border: 0 }}
+                                        allowFullScreen
+                                        loading="lazy"
+                                        referrerPolicy="strict-origin-when-cross-origin"
+                                        className="absolute inset-0 w-full h-full z-10 transition-all"
+                                    />
+                                </div>
+                            ): (
                                 <div className="relative w-full h-[300px] bg-slate-100 rounded-2xl overflow-hidden border border-black/5 shadow-sm hover:shadow-md transition-shadow">
                                     <div className="absolute inset-0 flex items-center justify-center text-gray-400 text-sm">Loading map...</div>
                                     <iframe
