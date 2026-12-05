@@ -258,7 +258,7 @@ export default function Navbar({ data, slug }: { data: any; slug?: string }) {
 
   return (
     <>
-      <div ref={ref} className="absolute top-0 left-0 w-full h-screen pointer-events-none -z-10 bg-transparent" />
+      <div ref={ref} className="absolute overflow-hidden top-0 left-0 w-full h-screen pointer-events-none -z-10 bg-transparent" />
 
       {/* DESKTOP TOP NAVIGATION */}
       <nav
