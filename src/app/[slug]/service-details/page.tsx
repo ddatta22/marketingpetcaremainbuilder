@@ -8,7 +8,8 @@ import {
 } from "@/lib/service-helpers";
 import ServiceDetailView from "@/components/landingpageone/ServiceDetailView";
 
-
+export const revalidate = 31536000;
+export const dynamicParams = true;
 
 export async function generateStaticParams() {
   return [];

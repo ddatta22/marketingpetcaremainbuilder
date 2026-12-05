@@ -187,34 +187,29 @@ export async function saveWebsiteContentAction(slug: string, websiteOneData: any
     return { success: false, error: error.message };
   }
 }
-function normalizeDomain(domain: string) {
-  return domain
-    .replace(/^https?:\/\//, "")
-    .replace(/^www\./, "")
-    .replace(/\/$/, "")
-    .trim()
-    .toLowerCase();
-}
 
 export async function publishWebsiteUpdatesAction(slug: string) {
   try {
-    const cleanSlug = slug.trim().toLowerCase();
-
-    // Read fresh directly from Firestore (not through getWebsiteData)
-    const websiteSnap = await getDoc(doc(db, "websites", cleanSlug));
+    // 1. Fetch the tenant document to check for an attached custom domain
+    const websiteRef = doc(db, "websites", slug);
+    const websiteSnap = await getDoc(websiteRef);
     const websiteData = websiteSnap.exists() ? websiteSnap.data() : null;
 
-    // 1. Immediately expire cached DB reads for this tenant
-    updateTag(`website-${cleanSlug}`);
+    // 2. Immediately expire ONLY this tenant's database cache (no global "website" tag)
+    updateTag(`website-${slug}`);
 
-    // 2. Purge rendered routes (ensure `/${cleanSlug}` matches your actual app/ folder path)
-    revalidatePath(`/${cleanSlug}`, "layout");
-    revalidatePath(`/${cleanSlug}/sitemap_api`);
-    revalidatePath(`/${cleanSlug}/llms.txt`);
+    // 3. Purge the homepage AND every nested subpage (/about, /services/*, /reviews, /faq, /contact, legal)
+    revalidatePath(`/${slug}`, "layout");
+    revalidatePath(`/${slug}/sitemap_api`);
+    revalidatePath(`/${slug}/llms.txt`);
 
-    // 3. Purge custom domain cache if connected
+    // 4. Do the exact same for the custom domain if one is connected
     if (websiteData?.customDomain) {
-      const cleanDomain = normalizeDomain(websiteData.customDomain);
+      const cleanDomain = websiteData.customDomain
+        .replace(/^https?:\/\//, "")
+        .replace(/^www\./, "")
+        .replace(/\/$/, "")
+        .trim();
 
       updateTag(`website-${cleanDomain}`);
       revalidatePath(`/${cleanDomain}`, "layout");
@@ -222,8 +217,8 @@ export async function publishWebsiteUpdatesAction(slug: string) {
       revalidatePath(`/${cleanDomain}/llms.txt`);
     }
 
-    // 4. Purge dashboard routes
-    revalidatePath(`/dashboard/${cleanSlug}`, "layout");
+    // 5. Purge the tenant's Dashboard, Settings, and Editor routes in one call
+    revalidatePath(`/dashboard/${slug}`, "layout");
 
     return { success: true };
   } catch (error: any) {

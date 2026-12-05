@@ -5,7 +5,8 @@ import SmartHeading from "@/components/ui/SmartHeading";
 import CTASection from "@/components/landingpageone/CTASection";
 import { buildTenantMetadata, getTenantPageContext } from "@/lib/tenant-metadata";
 
-
+export const revalidate = 31536000;
+export const dynamicParams = true;
 
 export async function generateStaticParams() {
   return [];
@@ -110,25 +111,25 @@ export default async function TermsAndConditionPage({
     customBlock?.lastUpdated ||
     (ctx.data?.lastUpdated
       ? new Date(ctx.data.lastUpdated).toLocaleDateString("en-US", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-      })
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+        })
       : new Date().toLocaleDateString("en-US", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-      }));
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+        }));
 
   const sections: TermsSection[] =
     Array.isArray(customBlock?.sections) && customBlock.sections.length > 0
       ? customBlock.sections
       : getDefaultTerms({
-        businessName,
-        domain: cleanDomain,
-        email,
-        phone,
-      });
+          businessName,
+          domain: cleanDomain,
+          email,
+          phone,
+        });
 
   return (
     <TenantShell data={data} settings={settings} isSubPage={false}>
