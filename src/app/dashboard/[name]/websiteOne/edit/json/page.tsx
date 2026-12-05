@@ -260,7 +260,7 @@ export default function LandingPageOneJsonEditor({ params }: { params: Promise<{
               {renderClassInput("Heading Classes", ["founder", "heading", "className"], "e.g. text-5xl font-bold")}
               {renderClassInput("Subheading Classes", ["founder", "subheading", "className"], "e.g. uppercase tracking-widest")}
               {renderClassInput("Description Classes", ["founder", "description", "className"], "e.g. text-lg leading-relaxed")}
-              {renderClassInput("Signature Classes", ["founder", "signature", "className"], "e.g. font-['Playfair_Display'] italic")}
+              {renderClassInput("Signature Classes", ["founder", "signature", "className"], "e.g.  italic")}
             </SectionAccordion>
             <SectionAccordion title="Gallery">
               {renderClassInput("Section Classes", ["gallery", "section", "className"], "e.g. py-24")}

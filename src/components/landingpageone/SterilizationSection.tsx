@@ -20,7 +20,7 @@ export default function SterilizationSection({ data }: { data: any }) {
                         
                         {/* Script "Every Time" & Heart/Paw */}
                         <div className="flex items-center gap-3 mb-8">
-                            <span className="font-['Playfair_Display'] italic text-5xl md:text-[60px] font-medium tracking-wide" style={{ color: data.heading?.scriptColor || '#68844d' }}>
+                            <span className="italic text-5xl md:text-[60px] font-medium tracking-wide" style={{ color: data.heading?.scriptColor || '#68844d' }}>
                                 {data.heading?.scriptText}
                             </span>
                             {/* Custom SVG Heart-Paw matching the design vibe */}
@@ -46,7 +46,7 @@ export default function SterilizationSection({ data }: { data: any }) {
                         </div>
 
                         {/* Tagline */}
-                        <div className="font-['Playfair_Display'] italic text-[28px] tracking-wide w-full text-center lg:text-left" style={{ color: data.footer?.color || '#4a2b18' }}>
+                        <div className="italic text-[28px] tracking-wide w-full text-center lg:text-left" style={{ color: data.footer?.color || '#4a2b18' }}>
                             {data.footer?.tagline}
                         </div>
 

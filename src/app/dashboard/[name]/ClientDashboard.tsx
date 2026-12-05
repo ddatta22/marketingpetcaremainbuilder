@@ -11,6 +11,7 @@ import WebsiteOne from "@/components/templates/WebsiteOne";
 import { deployWebsiteAction, publishWebsiteUpdatesAction } from "@/actions/tenant";
 import HostingCatch from "@/components/mainlandinpage/HostingCatch";
 import CustomDomainCard, { type DnsRecord } from "./CustomDomainCard";
+import { useRouter } from "next/navigation";
 
 interface DashboardProps {
   name: string;
@@ -56,7 +57,6 @@ export default function ClientDashboard({ name, dbData }: DashboardProps) {
   const [isDeploying, setIsDeploying] = useState(false);
   const [deployStep, setDeployStep] = useState(0);
   const [isPublishing, setIsPublishing] = useState(false);
-
   const scrollRef = useRef<HTMLDivElement>(null);
   const [isHovering, setIsHovering] = useState(false);
 
@@ -85,15 +85,22 @@ export default function ClientDashboard({ name, dbData }: DashboardProps) {
   const activeData = merge({}, dbData?.websiteOneData || {});
   const domainHelpHref = `mailto:${DOMAIN_HELP_EMAIL}?subject=${encodeURIComponent(`Connect my domain: ${name}`)}`;
 
+  const router = useRouter();
+
   const handlePublish = async () => {
     setIsPublishing(true);
-    const res = await publishWebsiteUpdatesAction(name);
-    if (res.success) {
-      alert("✅ Success! Your live website has been updated worldwide.");
-    } else {
-      alert("❌ Failed to publish: " + res.error);
+    try {
+      // Make sure `slug` (not a display title) is passed here
+      const res = await publishWebsiteUpdatesAction(name);
+      if (res.success) {
+        router.refresh();
+        alert("✅ Success! Your live website has been updated worldwide.");
+      } else {
+        alert("❌ Failed to publish: " + res.error);
+      }
+    } finally {
+      setIsPublishing(false);
     }
-    setIsPublishing(false);
   };
 
   const handleDeploy = async () => {

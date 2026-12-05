@@ -53,7 +53,7 @@ export default function FounderSection({ data }: { data: any }) {
                                         className="h-16 md:h-20 w-auto object-contain drop-shadow-sm opacity-90"
                                     />
                                 ) : (
-                                    <div className="font-['Playfair_Display'] italic text-3xl" style={{ color: data.signature?.color || '#1e0c05' }}>
+                                    <div className=" italic text-3xl" style={{ color: data.signature?.color || '#1e0c05' }}>
                                         {signatureText}
                                     </div>
                                 )}
