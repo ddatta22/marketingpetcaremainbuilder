@@ -6,8 +6,7 @@ import TrackClientView from "@/components/TrackClientView";
 import PreviewBanner from "@/components/PreviewBanner";
 import PreviewDashboardBadge from "@/components/PreviewDashboardBadge";
 
-export const revalidate = false; // Cached until revalidatePath is called on save
-export const dynamicParams = true;
+
 
 export async function generateStaticParams() {
   return [];

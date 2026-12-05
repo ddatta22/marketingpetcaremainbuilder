@@ -4,8 +4,7 @@ import TenantShell from "@/components/templates/TenantShell";
 import { buildTenantMetadata, getTenantPageContext } from "@/lib/tenant-metadata";
 import AboutPageView from "@/components/landingpageone/AboutPageView";
 
-export const revalidate = 31536000;
-export const dynamicParams = true;
+
 
 export async function generateStaticParams() {
   return [];

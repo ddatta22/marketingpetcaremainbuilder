@@ -3,9 +3,7 @@ import { doc, getDoc } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import WebsiteOne from "@/components/templates/WebsiteOne";
 
-// 🔥 Force Next.js to NEVER cache this secret preview page
-export const dynamic = "force-dynamic";
-export const fetchCache = "force-no-store";
+
 
 export default async function LivePage({ params }: { params: Promise<{ name: string }> }) {
   const { name } = await params;
