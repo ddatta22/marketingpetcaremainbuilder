@@ -1,662 +1,722 @@
 {
-  "comparison": {
+  "contactSection": {
+    "heading": {
+      "color": "#1e0c05",
+      "className": "",
+      "text": "Get In `Touch`"
+    },
+    "button": {
+      "className": "",
+      "text": "#ffffff",
+      "label": "Send Message",
+      "bg": "#99682A"
+    },
     "section": {
       "bg": "#ffffff",
       "className": ""
     },
     "description": {
-      "className": "",
-      "color": "#4b5563",
-      "text": "We designed Velvet Paw Grooming around what pets actually need—quiet individual attention, skilled coat care, and zero rushing."
-    },
-    "vsBadge": {
-      "className": "",
-      "text": "#ffffff",
-      "bg": "#c19034"
-    },
-    "leftColumn": {
-      "offers": [
-        "High-volume, assembly-line salon scheduling",
-        "Hours spent waiting in noisy drying cages",
-        "Rushed cuts that stress anxious or senior pets",
-        "One-size-fits-all bathing without coat-specific care",
-        "Limited evening availability for working pet parents"
-      ],
-      "textColor": "#4b5563",
-      "iconColor": "#6b7280",
-      "className": "",
-      "bg": "#f8f9fc"
-    },
-    "rightColumn": {
-      "iconColor": "#c19034",
-      "className": "",
-      "offers": [
-        "Dedicated 1-on-1 Luxury Spaw Dates from start to finish",
-        "Certified, experienced all-breed groomers",
-        "Calm, ethical, low-stress lounge environment",
-        "Matched with specialists for large desheds, small breeds & curly coats",
-        "Flexible weekday hours (Mon–Fri, 9:00 AM – 8:00 PM)"
-      ],
-      "textColor": "#ffffff",
-      "bg": "#262e6f"
-    },
-    "heading": {
-      "text": "Why Yorkton Pet Parents `Choose` Velvet Paw",
-      "className": "",
-      "color": "#141838"
+      "text": "Visit our Rocky River (19636 Center Ridge Rd) or Lakewood (15003 Madison Ave) salon, or call 216-228-7297 to book.",
+      "color": "#625b5b",
+      "className": ""
     }
   },
-  "statsBanner": {
-    "rating": {
-      "label": "Calm, Cage-Free Luxury Spaw Dates",
-      "score": "1-on-1",
+  "services": {
+    "styling": {
+      "cardBorder": "#ece5de",
+      "titleColor": "#1e0c05",
+      "iconColor": "#99682A",
+      "cardBg": "#ffffff",
       "className": "",
-      "stars": 5,
-      "scoreColor": "#ffffff",
-      "starColor": "#c19034",
-      "labelColor": "#e5e7eb",
-      "max": ""
-    },
-    "heading": {
-      "color": "#ffffff",
-      "className": "",
-      "text": "Trusted by Yorkton pet parents for ethical, stress-free, one-to-one grooming."
-    },
-    "experience": {
-      "titleColor": "#ffffff",
-      "title": "Certified All-Breed Team",
-      "iconColor": "#c19034",
-      "className": "",
-      "subtitle": "Apex Academy • Master Groom Canada",
-      "subColor": "#e5e7eb"
+      "priceColor": "#1e0c05"
     },
     "section": {
       "className": "",
-      "bg": "#262e6f"
+      "bg": "#faf3ec"
+    },
+    "heading": {
+      "color": "#1e0c05",
+      "text": "Our `Grooming` Services",
+      "className": ""
+    },
+    "cta": {
+      "bg": "#99682A",
+      "text": "#ffffff",
+      "href": "#services",
+      "className": "",
+      "label": "View All Services"
+    },
+    "items": [
+      {
+        "href": "#contact",
+        "className": "",
+        "priceLabel": "Custom Pricing",
+        "description": "Full service bath, customized shampoo & conditioner, blow dry, brush out, nail trim, ear cleaning, and a custom haircut styled for your pet's lifestyle.",
+        "ctaLabel": "Book Now",
+        "title": "Full Service Grooming",
+        "iconKey": "grooming"
+      },
+      {
+        "title": "Full Service Bath",
+        "priceLabel": "Custom Pricing",
+        "iconKey": "bath",
+        "href": "#contact",
+        "ctaLabel": "Book Now",
+        "className": "",
+        "description": "Customized shampoo and conditioner tailored to your pet's skin and coat type, plus finishing spray, blow dry, brush out, nail trim, and ear cleaning."
+      },
+      {
+        "ctaLabel": "Book Now",
+        "priceLabel": "$55 – $95+",
+        "href": "#contact",
+        "className": "",
+        "iconKey": "scissor",
+        "title": "Cat Grooming Service",
+        "description": "Gentle feline baths ($55–$75) and full cat haircuts ($95+) tailored to your cat's size, coat type, and temperament."
+      },
+      {
+        "priceLabel": "Up to 6 Mos",
+        "className": "",
+        "description": "Introductory puppy grooming including bath, blow out, cologne spritz, nail trim, ear cleaning, plus gentle face, sanitary, and paw pad trims.",
+        "href": "#contact",
+        "title": "Puppy Package",
+        "ctaLabel": "Book Now",
+        "iconKey": "nail"
+      }
+    ],
+    "description": {
+      "text": "Full-service dog and cat grooming tailored to your pet's size, coat type, and temperament—plus Spa Works ($30) and a la carte add-ons.",
+      "className": "",
+      "color": "#625b5b"
     }
   },
   "faq": {
-    "heading": {
-      "text": "`Frequently` Asked `Questions`",
-      "className": "",
-      "color": "#141838"
-    },
     "items": [
       {
-        "answer": "Your pet is booked for a dedicated time slot with their groomer from bath to finish—meaning no crowded waiting kennels, minimal noise, and a calm, low-stress experience.",
+        "answer": "Pricing is customized based on your pet's size, weight, coat type, and temperament. Every Full Service Bath and Groom includes customized shampoo and conditioner, blow dry, brush out, nail trim, and ear cleaning.",
         "className": "",
-        "question": "What does one-to-one luxury grooming mean?"
-      },
-      {
-        "question": "Where are you located and what are your hours?",
-        "className": "",
-        "answer": "We are located at 93 Myrtle Ave in Yorkton, SK (sharing our commercial luxury lounge with Spotted Hyena Dog Supply) and are open Monday through Friday from 9:00 AM to 8:00 PM."
+        "question": "How is grooming pricing determined?"
       },
       {
         "className": "",
-        "answer": "You can text us directly at 306-621-2758 or 306-516-0562, email groomvelvetpaw@gmail.com, or send a booking request right through the form on this page with your pet's breed and service needed.",
-        "question": "How do I book an appointment?"
+        "answer": "We recommend professional grooming every 4 to 6 weeks to keep your pet's coat healthy, clean, and mat-free, while maintaining comfortable nail length and ear hygiene.",
+        "question": "How often should my pet be groomed?"
       },
       {
+        "answer": "Yes! We offer The Works ($20) and Spa Works ($30) packages alongside a la carte teeth brushing, de-shedding treatments, nail filing, and medicated shampoos. Please give 48 hours' notice for rescheduling or cancellations.",
         "className": "",
-        "question": "Do you groom all dog breeds—and other pets too?",
-        "answer": "Yes! Our team covers all breeds with dedicated expertise in large desheds, small breeds, and curly or wavy coats—and we even welcome friendly non-canine companions like pot-belly pigs by appointment."
+        "question": "Do you offer spa add-ons and what is your cancellation policy?"
       }
     ],
+    "heading": {
+      "className": "",
+      "color": "#1e0c05",
+      "text": "Common `Grooming` Questions"
+    },
+    "description": {
+      "color": "#625b5b",
+      "text": "Find answers about our pricing, grooming schedule, add-ons, and salon policies.",
+      "className": ""
+    },
     "styling": {
-      "questionColor": "#141838",
-      "dividerColor": "#e5e7eb",
-      "className": "",
-      "iconColor": "#c19034",
-      "answerColor": "#4b5563"
-    },
-    "section": {
-      "className": "",
-      "bg": "#f8f9fc"
-    },
-    "description": {
-      "color": "#4b5563",
-      "className": "",
-      "text": "Everything you need to know before booking your pet's one-to-one Spaw Date in Yorkton."
-    }
-  },
-  "about": {
-    "heading": {
-      "text": "Meet the Team Behind `Velvet Paw`",
-      "className": "",
-      "color": "#141838"
-    },
-    "featuresList": {
-      "className": "",
-      "features": [
-        "Kerri-Lynn Larsen — Certified groomer & large deshed specialist",
-        "Olha Honcharova — All-breed & small-breed grooming specialist",
-        "Shared luxury lounge at 93 Myrtle Ave with Spotted Hyena Dog Supply"
-      ],
-      "featureIconColor": "#c19034",
-      "featureColor": "#141838"
-    },
-    "description": {
-      "className": "whitespace-pre-line",
-      "color": "#4b5563",
-      "text": "Led by Kerri-Lynn Larsen (certified through the Apex Academy of Professional Grooming and Animal Arts) alongside Olha Honcharova, Velvet Paw Grooming was built to bring calm, ethical, one-to-one care to Yorkton pet parents.\n\nOperating out of our dedicated luxury grooming lounge at 93 Myrtle Avenue in partnership with Chelsey Buchinski of Spotted Hyena Dog Supply, our all-breed team pairs specialized coat expertise—covering large-breed deshedding, small-breed styling, and curly or wavy coats—with unhurried, compassionate handling for every pet that walks through our doors."
-    },
-    "section": {
-      "className": "",
-      "bg": "#f8f9fc"
-    },
-    "cta": {
-      "className": "",
-      "label": "Text 306-621-2758 to Book",
-      "text": "#ffffff",
-      "bg": "#262e6f",
-      "href": "tel:+13066212758"
-    },
-    "image": {
-      "imagecolor": "#262e6f",
-      "src": "https://res.cloudinary.com/ta5klglv/image/upload/v1796473766/nexpetcare_uploads/t6eqalddhzox8ja6wy7z.avif",
-      "className": ""
-    }
-  },
-  "contactSection": {
-    "button": {
-      "text": "#ffffff",
-      "bg": "#262e6f",
-      "label": "Request Spaw Date",
-      "className": ""
-    },
-    "description": {
-      "color": "#4b5563",
-      "text": "Send a message below or text 306-621-2758 / 306-516-0562 with your pet's breed, coat condition, and preferred day—we'll get back to you promptly.",
+      "iconColor": "#99682A",
+      "answerColor": "#625b5b",
+      "questionColor": "#1e0c05",
+      "dividerColor": "#ece5de",
       "className": ""
     },
     "section": {
       "className": "",
-      "bg": "#ffffff"
-    },
-    "heading": {
-      "text": "`Book` a Spaw Date or `Message` Us",
-      "className": "",
-      "color": "#141838"
-    }
-  },
-  "imageSlider": {
-    "heading": {
-      "className": "",
-      "text": "Fresh From Their `Spaw Date`",
-      "color": "#141838"
-    },
-    "items": [
-      {
-        "alt": "Freshly groomed dog at Velvet Paw Grooming",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796475129/nexpetcare_uploads/opghgjomfcgqi1w5mhy9.avif",
-        "className": ""
-      },
-      {
-        "className": "",
-        "alt": "Luxury bath and fluff dry",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796475134/nexpetcare_uploads/i6ek0zdthtzewbnhr7yb.avif"
-      },
-      {
-        "alt": "Happy pup after Spaw Date",
-        "className": "",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796475140/nexpetcare_uploads/yrx0n8w6pksjqh307gp8.avif"
-      },
-      {
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796475152/nexpetcare_uploads/feitxxhoq41u4agoybq3.avif",
-        "className": "",
-        "alt": "Breed standard trim"
-      },
-      {
-        "alt": "Smiling freshly groomed dog",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796475147/nexpetcare_uploads/iwybyv4gkz4bzrglgtnf.avif",
-        "className": ""
-      },
-      {
-        "alt": "Plush coat finish",
-        "className": "",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796475158/nexpetcare_uploads/nvi7zujdezyxskyytd75.avif"
-      },
-      {
-        "className": "",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796475180/nexpetcare_uploads/drlmjgxkiybadowgtm4l.avif",
-        "alt": "New Image"
-      }
-    ],
-    "section": {
-      "className": "",
-      "bg": "#ffffff"
-    },
-    "description": {
-      "className": "",
-      "color": "#4b5563",
-      "text": "Check out some of the happy, freshly groomed pups and furry friends visiting our Yorkton lounge."
+      "bg": "#faf3ec"
     }
   },
   "navbar": {
+    "styling": {
+      "linkColor": "#625b5b",
+      "linkHoverColor": "#1e0c05"
+    },
     "links": [
       {
-        "icon": "Home",
         "href": "#home",
-        "className": "",
-        "label": "Home"
+        "icon": "Home",
+        "label": "Home",
+        "className": ""
       },
       {
-        "icon": "Calendar",
         "className": "",
+        "href": "#gallery",
         "label": "Gallery",
-        "href": "#gallery"
+        "icon": "Calendar"
       },
       {
-        "icon": "Briefcase",
         "className": "",
+        "icon": "Briefcase",
         "href": "#services",
         "label": "Services"
       },
       {
-        "label": "Spaw Experience",
         "icon": "Dog",
         "href": "#process",
+        "label": "Process",
         "className": ""
       },
       {
         "href": "#reviews",
         "className": "",
-        "label": "Reviews",
-        "icon": "Reviews"
+        "icon": "Reviews",
+        "label": "Reviews"
       },
       {
-        "className": "",
         "icon": "MessageSquare",
         "label": "FAQ",
-        "href": "#faq"
+        "href": "#faq",
+        "className": ""
       }
     ],
     "cta": {
+      "label": "Book Now",
       "className": "",
-      "label": "Book a Spaw Date",
-      "bg": "#262e6f",
+      "href": "#contact",
       "text": "#ffffff",
-      "href": "#contact"
+      "bg": "#99682A"
+    },
+    "section": {
+      "className": "",
+      "bg": "#ffffff"
     },
     "logo": {
       "className": "",
-      "src": "https://res.cloudinary.com/ta5klglv/image/upload/f_auto,q_auto/v1795960284/logos/logo_1795960284920",
-      "alt": "Velvet Paw Grooming Logo"
+      "src": "https://res.cloudinary.com/ta5klglv/image/upload/v1796626143/logos/custom_1796626143377.webp",
+      "alt": "The Grooming Loft by Sophie Logo"
+    }
+  },
+  "imageSlider": {
+    "description": {
+      "text": "Take a look at the dogs and cats styled at our Rocky River and Lakewood salons.",
+      "color": "#625b5b",
+      "className": ""
+    },
+    "heading": {
+      "className": "",
+      "color": "#1e0c05",
+      "text": "See Our `Work`"
+    },
+    "items": [
+      {
+        "alt": "Happy Pet 1",
+        "image": "https://demo.nexpetcare.com/demowebsite/1.avif",
+        "className": ""
+      },
+      {
+        "image": "https://demo.nexpetcare.com/demowebsite/2.avif",
+        "className": "",
+        "alt": "Happy Pet 2"
+      },
+      {
+        "className": "",
+        "image": "https://demo.nexpetcare.com/demowebsite/3.avif",
+        "alt": "Happy Pet 3"
+      },
+      {
+        "image": "https://demo.nexpetcare.com/demowebsite/4.avif",
+        "alt": "Happy Pet 4",
+        "className": ""
+      },
+      {
+        "image": "https://demo.nexpetcare.com/demowebsite/5.avif",
+        "alt": "Happy Pet 5",
+        "className": ""
+      },
+      {
+        "className": "",
+        "alt": "Happy Pet 6",
+        "image": "https://demo.nexpetcare.com/demowebsite/6.avif"
+      }
+    ],
+    "section": {
+      "bg": "#ffffff",
+      "className": ""
+    }
+  },
+  "about": {
+    "featuresList": {
+      "features": [
+        "Experienced team of 9 dedicated pet stylists",
+        "Two convenient salons in Rocky River & Lakewood",
+        "Calm, bond-first dog & cat grooming care"
+      ],
+      "className": "",
+      "featureIconColor": "#99682A",
+      "featureColor": "#1e0c05"
+    },
+    "cta": {
+      "text": "#ffffff",
+      "label": "Book Either Location",
+      "className": "",
+      "href": "#contact",
+      "bg": "#99682A"
+    },
+    "heading": {
+      "text": "About Our `Salons`",
+      "color": "#1e0c05",
+      "className": ""
+    },
+    "description": {
+      "className": "",
+      "color": "#625b5b",
+      "text": "Led by Sophie and our team of experienced stylists, The Grooming Loft by Sophie proudly serves pet families across Rocky River and Lakewood. We believe great grooming begins with building a gentle bond between pet, owner, and groomer."
+    },
+    "image": {
+      "imagecolor": "#99682A",
+      "src": "https://demo.nexpetcare.com/demowebsite/about.avif",
+      "className": ""
+    },
+    "section": {
+      "bg": "#ffffff",
+      "className": ""
+    }
+  },
+  "footer": {
+    "socials": {
+      "instagram": "https://www.instagram.com/thegroomingloftbysophie",
+      "facebook": "https://www.facebook.com/TheGroomingLoftbySophie"
+    },
+    "section": {
+      "className": "",
+      "bg": "#fdfdfd"
+    },
+    "logo": {
+      "className": "",
+      "alt": "The Grooming Loft by Sophie Logo",
+      "src": "https://res.cloudinary.com/ta5klglv/image/upload/v1796626143/logos/custom_1796626143377.webp"
+    },
+    "quickLinks": [
+      {
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Gallery",
+        "href": "#gallery"
+      },
+      {
+        "label": "Reviews",
+        "href": "#reviews"
+      },
+      {
+        "href": "#faq",
+        "label": "FAQ"
+      }
+    ],
+    "info": {
+      "locationOneName": "Rocky River Salon",
+      "address": "19636 Center Ridge Rd, Rocky River, OH 44116, United States",
+      "hours": "Mon – Fri: 8am – 6pm | Sat – Sun: 9am – 3pm",
+      "locationTwoName": "Lakewood Salon",
+      "addressTwo": "15003 Madison Ave, Lakewood, OH 44107, United States",
+      "hoursTwo": "Mon – Fri: 9am – 6pm | Sat – Sun: 9am – 3pm",
+      "phone": {
+        "href": "tel:+12162287297",
+        "label": "+1 216-228-7297"
+      },
+      "email": {
+        "label": "thegroomingloftbysophie@gmail.com",
+        "href": "mailto:thegroomingloftbysophie@gmail.com"
+      },
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d422.36906382043003!2d-81.8022786505395!3d41.477073355877934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8830f37dab605f9d%3A0xd163e841b0ea870!2sThe%20Grooming%20Loft%20by%20Sophie!5e1!3m2!1sen!2sin!4v1797099820318!5m2!1sen!2sin",
+      "locationtwo": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d410.4176824840503!2d-81.84096313197045!3d41.46559817910117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8830edcd70dae2d1%3A0x207a0828d0455287!2sThe%20Grooming%20Loft%20by%20Sophie!5e1!3m2!1sen!2sin!4v1797100015471!5m2!1sen!2sin",
+      "storefrontImage": {
+        "src": "https://demo.nexpetcare.com/demowebsite/storeimage.avif"
+      }
+    },
+    "disclaimer": "Please provide 48 hours' notice for cancellations or rescheduling ($35 late cancellation fee). Pets must be picked up within 1 hour of completion notification. Please consult with our stylists regarding your pet's specific coat and health needs.",
+    "styling": {
+      "iconText": "#ffffff",
+      "textColor": "#1e0c05",
+      "mutedColor": "#625b5b",
+      "iconBg": "#99682A"
+    },
+    "copyright": "Copyright © 2026 The Grooming Loft by Sophie. All rights reserved.",
+    "legalLinks": [
+      {
+        "href": "#",
+        "label": "Privacy Policy"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "#"
+      },
+      {
+        "href": "#",
+        "label": "Cancellation Policy"
+      }
+    ]
+  },
+  "comparison": {
+    "rightColumn": {
+      "bg": "#99682A",
+      "iconColor": "#ffffff",
+      "offers": [
+        "Patient, experienced stylists led by Sophie",
+        "Customized shampoos & conditioners per coat",
+        "Calm, welcoming, bond-first care",
+        "Dedicated dog, cat & puppy packages",
+        "Two convenient salons in Rocky River & Lakewood",
+        "Open 7 days a week for busy pet parents"
+      ],
+      "textColor": "#ffffff",
+      "className": ""
+    },
+    "leftColumn": {
+      "bg": "#faf3ec",
+      "iconColor": "#625b5b",
+      "offers": [
+        "Rushed, assembly-line salon visits",
+        "Generic shampoos for every skin type",
+        "Loud, stressful kennel environments",
+        "Limited options for cats or young puppies",
+        "Inconvenient single-location hours",
+        "Inconsistent cuts from visit to visit"
+      ],
+      "className": "",
+      "textColor": "#625b5b"
+    },
+    "description": {
+      "text": "See why doodle, poodle, dog, and cat owners across Lakewood and Rocky River trust our team.",
+      "className": "",
+      "color": "#625b5b"
     },
     "section": {
       "bg": "#ffffff",
       "className": ""
     },
-    "styling": {
-      "linkHoverColor": "#262e6f",
-      "linkColor": "#4b5563"
+    "vsBadge": {
+      "className": "",
+      "text": "#ffffff",
+      "bg": "#1e0c05"
+    },
+    "heading": {
+      "text": "Why Local Owners `Choose` Us",
+      "color": "#1e0c05",
+      "className": ""
     }
   },
-  "process": {
-    "heading": {
-      "text": "How Your Pet's `Spaw Date` Works",
-      "color": "#141838",
-      "className": ""
-    },
-    "description": {
-      "text": "We schedule every appointment individually so your pet stays relaxed from arrival to pick-up.",
-      "color": "#4b5563",
-      "className": ""
-    },
-    "styling": {
+  "statsBanner": {
+    "rating": {
+      "max": "/5",
       "className": "",
-      "lineColor": "#c19034"
+      "score": "4.9",
+      "starColor": "#ffffff",
+      "scoreColor": "#fdfdfd",
+      "label": "5-Star Reviews: 124+",
+      "stars": 5,
+      "labelColor": "#ffffff"
+    },
+    "heading": {
+      "className": "",
+      "color": "#fdfdfd",
+      "text": "Our Proven Results"
+    },
+    "experience": {
+      "iconColor": "#ffffff",
+      "title": "Rocky River & Lakewood Salons",
+      "subtitle": "19636 Center Ridge Rd (Rocky River) & 15003 Madison Ave (Lakewood)",
+      "className": "",
+      "titleColor": "#fdfdfd",
+      "subColor": "#ffffff"
     },
     "section": {
       "className": "",
-      "bg": "#f8f9fc"
-    },
-    "steps": [
-      {
-        "titleColor": "#141838",
-        "className": "",
-        "id": "01",
-        "description": "Text us at 306-621-2758 or 306-516-0562 (or message us below) with your pet's breed, coat type, and preferred weekday between 9:00 AM and 8:00 PM.",
-        "title": "Text or Message to Reserve",
-        "descColor": "#4b5563",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476191/nexpetcare_uploads/zvwwh9y9fxqmkdwmylbh.avif"
-      },
-      {
-        "title": "Calm 1-on-1 Lounge Session",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476384/nexpetcare_uploads/mypa0fo7zyr68uikhoyv.avif",
-        "className": "",
-        "titleColor": "#141838",
-        "descColor": "#4b5563",
-        "id": "02",
-        "description": "Arrive at our 93 Myrtle Ave luxury grooming lounge in Yorkton for a dedicated one-to-one appointment—zero loud kennel rooms or assembly-line rushing."
-      },
-      {
-        "titleColor": "#141838",
-        "className": "",
-        "image": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476400/nexpetcare_uploads/dl5ubwq8biokjyfr9xzx.avif",
-        "description": "Pick up your relaxed, freshly styled companion right on schedule—and browse Spotted Hyena Dog Supply right inside our shared lounge!",
-        "title": "Pick Up a Happy, Fresh Pet",
-        "id": "03",
-        "descColor": "#4b5563"
-      }
-    ]
+      "bg": "#1e0c05"
+    }
   },
-  "reviews": {
-    "section": {
-      "bg": "#f8f9fc",
-      "className": ""
-    },
-    "heading": {
-      "text": "The `reviews` say it `all`",
+  "ctaSection": {
+    "image": {
       "className": "",
-      "color": "#141838"
-    },
-    "columns": {
-      "col1": [
-        {
-          "titleColor": "#141838",
-          "textColor": "#4b5563",
-          "name": "Shawna Boyda",
-          "type": "review",
-          "starColor": "#c19034",
-          "avatar": "https://res.cloudinary.com/ta5klglv/image/upload/v1796473883/nexpetcare_uploads/uhnjne1nb3uxbwqq1she.avif",
-          "text": "Amazing! My dogs love going amd they smell so pretty when I pick them up!! Highly recommended",
-          "role": "Dog Owner",
-          "bg": "#ffffff"
-        },
-        {
-          "textColor": "#ffffff",
-          "starColor": "#ffffff",
-          "subtext": "1-on-1 Luxury Spaw Care",
-          "scoreColor": "#ffffff",
-          "bg": "#262e6f",
-          "score": "5.0",
-          "type": "stat-numeric",
-          "scale": "/5"
-        }
-      ],
-      "col2": [
-        {
-          "avatar": "https://res.cloudinary.com/ta5klglv/image/upload/v1796473937/nexpetcare_uploads/kbiauztazdrqm9l1gv5v.avif",
-          "starColor": "#c19034",
-          "name": "Micheline Cox",
-          "bg": "#ffffff",
-          "type": "review",
-          "titleColor": "#141838",
-          "textColor": "#4b5563",
-          "text": "I highly recommend 'Velvet Paw Grooming'! Amber, my Australian Shepherd, looks beautiful, smells awesome and is one happy girl. It is evident how much Kerry-Lynn loves what she does. So happy to have found this precious gem. Wishing Kerry-Lynn much success!",
-          "role": "Dog Owner"
-        }
-      ],
-      "col3": [
-        {
-          "heading": "100%",
-          "image": "https://nexpetcare.com/demowebsite/reviewcard.avif",
-          "iconColor": "#ffffff",
-          "subtext": "Ethical One-to-One Grooming",
-          "bg": "#c19034",
-          "textColor": "#ffffff",
-          "type": "stat-image"
-        },
-        {
-          "text": "Great service",
-          "role": "Dog Owner",
-          "textColor": "#4b5563",
-          "bg": "#ffffff",
-          "name": "K Maupin",
-          "type": "review",
-          "starColor": "#c19034",
-          "titleColor": "#141838",
-          "avatar": "https://res.cloudinary.com/ta5klglv/image/upload/v1796473996/nexpetcare_uploads/ikhe5lzv3d7w1nqdgny3.avif"
-        }
-      ]
+      "src": "https://demo.nexpetcare.com/demowebsite/cta.avif"
     },
     "description": {
+      "color": "#625b5b",
       "className": "",
-      "text": "Our rating truly speaks for itself — but the words behind it speak even louder and clearer, expressing our commitment.",
-      "color": "#4b5563"
+      "text": "Book your pet's appointment at our Rocky River or Lakewood studio—open 7 days a week."
+    },
+    "heading": {
+      "text": "Ready to `Book`?",
+      "color": "#1e0c05",
+      "className": ""
+    },
+    "cta": {
+      "href": "#contact",
+      "label": "Book Appointment",
+      "bg": "#99682A",
+      "text": "#ffffff",
+      "className": ""
+    },
+    "section": {
+      "bg": "#faf3ec",
+      "className": ""
     }
   },
   "hero": {
     "description": {
+      "color": "#1e0c05",
       "className": "",
-      "text": "Yorkton's certified, one-to-one luxury grooming lounge at 93 Myrtle Ave. No crowded cages or assembly-line rushing—just calm, ethical, personalized Spaw Dates tailored to your pet's coat and comfort.",
-      "color": "#000000"
+      "text": "Premier full-service dog and cat grooming across Rocky River & Lakewood, OH. Gentle, bond-first care tailored to your pet."
     },
-    "mobileImage": {
-      "imagecolor": "#262e6f",
+    "section": {
       "className": "",
-      "src": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476995/nexpetcare_uploads/yvqoef4n7uwfiw4bsfse.avif"
+      "bg": "#ffffff"
     },
     "socialProof": {
-      "textColor": "#000000",
-      "starColor": "#faab00",
+      "textColor": "#1e0c05",
+      "starColor": "#99682A",
+      "className": "",
       "stars": 5,
-      "className": "",
-      "text": "Apex Academy Certified • Ethical 1-on-1 Luxury Spaw Dates"
-    },
-    "cta": {
-      "label": "Request a Spaw Date",
-      "href": "#contact",
-      "bg": "#262e6f",
-      "className": "",
-      "text": "#ffffff"
+      "text": "Trusted by 124+ local pet owners with a 4.9 rating."
     },
     "heading": {
       "className": "",
-      "color": "#141838",
-      "text": "One-to-One `Luxury` Pet Grooming in `Yorkton`"
+      "color": "#1e0c05",
+      "text": "Premier Grooming in `Rocky River & Lakewood`"
+    },
+    "cta": {
+      "href": "#contact",
+      "className": "",
+      "bg": "#99682A",
+      "text": "#ffffff",
+      "label": "Book Appointment"
+    },
+    "mobileImage": {
+      "className": "",
+      "src": "https://demo.nexpetcare.com/demowebsite/heropageimagesmallscreen.avif",
+      "imagecolor": "#99682A"
     },
     "image": {
       "className": "",
-      "src": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476788/nexpetcare_uploads/bflwhhwhxjzu1hdx571p.avif",
-      "imagecolor": "#262e6f"
-    },
-    "section": {
-      "bg": "#f8f9fc",
-      "className": ""
+      "imagecolor": "#99682A",
+      "src": "https://demo.nexpetcare.com/demowebsite/homepageimage.avif"
     }
   },
-  "theme": {
-    "primaryColor": "#262e6f"
-  },
-  "gallery": {
-    "section": {
-      "className": "",
-      "bg": "#ffffff"
-    },
-    "styling": {
-      "badgeText": "#ffffff",
-      "arrowColor": "#c19034",
-      "badgeBg": "#262e6f",
-      "className": ""
-    },
-    "description": {
-      "color": "#4b5563",
-      "text": "From full breed-standard grooms and heavy deshedding to plush coat transformations—see the calm, detail-focused care behind every Velvet Paw Spaw Date.",
-      "className": ""
-    },
+  "process": {
     "heading": {
       "className": "",
-      "color": "#141838",
-      "text": "See the `Velvet Paw` Difference"
+      "text": "Our `Simple` Process",
+      "color": "#1e0c05"
     },
-    "items": [
+    "steps": [
       {
-        "after": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476432/nexpetcare_uploads/pubkmrizal32kfbl56hj.avif",
+        "titleColor": "#1e0c05",
         "className": "",
-        "id": 1,
-        "before": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476426/nexpetcare_uploads/czsxeh9zosymx9gzxrko.avif",
-        "alt": "Large breed deshed and coat transformation"
+        "image": "https://demo.nexpetcare.com/demowebsite/step1.avif",
+        "description": "Choose Rocky River or Lakewood and schedule your bath, haircut, or cat groom.",
+        "descColor": "#625b5b",
+        "id": "01",
+        "title": "Pick your location & service"
       },
       {
-        "className": "",
-        "after": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476481/nexpetcare_uploads/o8ldep22e9njmdq0hhm9.avif",
-        "before": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476441/nexpetcare_uploads/fm8hwwjfkvyork9ylb8u.avif",
-        "id": 2,
-        "alt": "Long coat conditioning and tidy"
+        "id": "02",
+        "image": "https://demo.nexpetcare.com/demowebsite/step2.avif",
+        "title": "Gentle, bond-first care",
+        "descColor": "#625b5b",
+        "description": "Our stylists customize shampoos and cuts to keep your dog or cat relaxed.",
+        "titleColor": "#1e0c05",
+        "className": ""
       },
       {
+        "descColor": "#625b5b",
+        "title": "Pick up a happy pet",
+        "image": "https://demo.nexpetcare.com/demowebsite/step3.avif",
+        "titleColor": "#1e0c05",
+        "description": "We notify you as soon as grooming is finished so your fresh, happy pet goes right home.",
         "className": "",
-        "before": "https://nexpetcare.com/demowebsite/b3.avif",
-        "id": 3,
-        "alt": "Curly coat scissor finish",
-        "after": "https://nexpetcare.com/demowebsite/a3.avif"
+        "id": "03"
       }
-    ]
-  },
-  "footer": {
-    "info": {
-      "email": {
-        "href": "mailto:groomvelvetpaw@gmail.com",
-        "label": "groomvelvetpaw@gmail.com"
-      },
-      "address": "93 Myrtle Ave, Yorkton, SK S3N 1P8, Canada (Mon–Fri: 9:00 AM – 8:00 PM)",
-      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2375.625288707838!2d-102.4651612!3d51.213770499999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52e3adfe2771b565%3A0xba1ac216e56df19!2sVelvet%20Paw%20Grooming!5e1!3m2!1sen!2sin!4v1796465015408!5m2!1sen!2sin",
-      "phone": {
-        "label": "+1 306-621-2758",
-        "href": "tel:+13066212758"
-      }
-    },
-    "section": {
-      "className": "",
-      "bg": "#ffffff"
-    },
+    ],
     "styling": {
-      "iconBg": "#262e6f",
-      "iconText": "#ffffff",
-      "textColor": "#141838",
-      "mutedColor": "#4b5563"
-    },
-    "copyright": "Copyright © 2026 Velvet Paw Grooming. All rights reserved.",
-    "socials": {
-      "facebook": "https://www.facebook.com/p/Velvet-Paw-Grooming-61588259132911",
-      "instagram": "#"
-    },
-    "logo": {
-      "src": "https://res.cloudinary.com/ta5klglv/image/upload/f_auto,q_auto/v1795960284/logos/logo_1795960284920",
-      "alt": "Velvet Paw Grooming Logo",
-      "className": ""
-    }
-  },
-  "ctaSection": {
-    "description": {
       "className": "",
-      "text": "Text 306-621-2758 or reserve online today—evening appointments available Mon–Fri until 8:00 PM at 93 Myrtle Ave.",
-      "color": "#000000"
+      "lineColor": "#99682A"
     },
     "section": {
       "bg": "#ffffff",
       "className": ""
     },
-    "cta": {
+    "description": {
+      "text": "Stress-free grooming across two convenient West Side Cleveland locations.",
       "className": "",
-      "bg": "#c19034",
-      "href": "tel:+13066212758",
-      "label": "Text 306-621-2758",
-      "text": "#ffffff"
+      "color": "#625b5b"
+    }
+  },
+  "theme": {
+    "primaryColor": "#99682A"
+  },
+  "reviews": {
+    "section": {
+      "className": "",
+      "bg": "#ffffff"
     },
-    "image": {
-      "src": "https://res.cloudinary.com/ta5klglv/image/upload/v1796476514/nexpetcare_uploads/ur5usi72wcxu8u1llkb0.avif",
-      "className": ""
+    "description": {
+      "className": "",
+      "color": "#625b5b",
+      "text": "Read feedback from local dog and cat parents in Rocky River and Lakewood."
+    },
+    "columns": {
+      "col1": [
+        {
+          "text": "“I cannot thank Sophie enough for all of her expertise taking care of my fur baby, Lola. As an inexperienced doodle owner, she has never been anything less than patient and understanding.”",
+          "titleColor": "#1e0c05",
+          "name": "Crystal Johnson",
+          "avatar": "https://demo.nexpetcare.com/demowebsite/person1.webp",
+          "bg": "#faf3ec",
+          "textColor": "#625b5b",
+          "starColor": "#99682A",
+          "role": "Doodle Owner",
+          "type": "review"
+        },
+        {
+          "score": "4.9",
+          "type": "stat-numeric",
+          "scoreColor": "#ffffff",
+          "bg": "#99682A",
+          "subtext": "Trusted by 124+ owners",
+          "scale": "/5",
+          "starColor": "#ffffff",
+          "textColor": "#ffffff"
+        }
+      ],
+      "col2": [
+        {
+          "textColor": "#625b5b",
+          "starColor": "#99682A",
+          "text": "“She has groomed my standard poodles many times and has some of the finest scissoring skills I have ever seen. Sophie is AMAZING and any dog owner should consider her for their lifelong groomer!”",
+          "titleColor": "#1e0c05",
+          "name": "Darren Allison Rudd",
+          "bg": "#faf3ec",
+          "avatar": "https://demo.nexpetcare.com/demowebsite/person2.webp",
+          "role": "Standard Poodle Owner",
+          "type": "review"
+        }
+      ],
+      "col3": [
+        {
+          "image": "https://demo.nexpetcare.com/demowebsite/reviewcard.avif",
+          "textColor": "#ffffff",
+          "bg": "#99682A",
+          "heading": "2",
+          "type": "stat-image",
+          "iconColor": "#ffffff",
+          "subtext": "Rocky River & Lakewood Salons"
+        },
+        {
+          "name": "Sherine Nejadfard",
+          "type": "review",
+          "role": "Dog Owner",
+          "bg": "#faf3ec",
+          "titleColor": "#1e0c05",
+          "text": "“Sophie does the best style cuts on my dog and is the best groomer I've had. She takes such good care of my dog. I've been taking my dog to her for years.”",
+          "textColor": "#625b5b",
+          "starColor": "#99682A",
+          "avatar": "https://demo.nexpetcare.com/demowebsite/person3.webp"
+        }
+      ]
     },
     "heading": {
-      "color": "#c19034",
-      "text": "Book Your Pet's `Luxury Spaw Date` in Yorkton",
+      "text": "What `Neighbors` Say",
+      "className": "",
+      "color": "#1e0c05"
+    }
+  },
+  "gallery": {
+    "styling": {
+      "badgeBg": "#faf3ec",
+      "className": "",
+      "arrowColor": "#99682A",
+      "badgeText": "#1e0c05"
+    },
+    "section": {
+      "className": "",
+      "bg": "#ffffff"
+    },
+    "items": [
+      {
+        "alt": "Dog grooming transformation",
+        "className": "",
+        "id": 1,
+        "after": "https://demo.nexpetcare.com/demowebsite/a1.avif",
+        "before": "https://demo.nexpetcare.com/demowebsite/b1.avif"
+      },
+      {
+        "id": 2,
+        "before": "https://demo.nexpetcare.com/demowebsite/b2.avif",
+        "className": "",
+        "alt": "Cat grooming transformation",
+        "after": "https://demo.nexpetcare.com/demowebsite/a2.avif"
+      },
+      {
+        "after": "https://demo.nexpetcare.com/demowebsite/a3.avif",
+        "className": "",
+        "before": "https://demo.nexpetcare.com/demowebsite/b3.avif",
+        "id": 3,
+        "alt": "Pet styling transformation"
+      }
+    ],
+    "description": {
+      "className": "",
+      "text": "Before and after transformations from our Rocky River and Lakewood studios.",
+      "color": "#625b5b"
+    },
+    "heading": {
+      "color": "#1e0c05",
+      "text": "Our `Grooming` Transformations",
       "className": ""
     }
   },
   "insights": {
-    "styling": {
-      "cardDateText": "#4b5563",
-      "cardTitle": "#141838",
+    "items": [
+      {
+        "date": "Grooming Guide",
+        "className": "",
+        "image": "https://demo.nexpetcare.com/demowebsite/blog1.avif",
+        "id": 1,
+        "title": "Why your dog's haircut takes more care than yours"
+      },
+      {
+        "id": 2,
+        "title": "How often should your dog or cat be groomed?",
+        "image": "https://demo.nexpetcare.com/demowebsite/blog2.avif",
+        "className": "",
+        "date": "Care Tips"
+      },
+      {
+        "date": "Puppy Care",
+        "image": "https://demo.nexpetcare.com/demowebsite/blog3.avif",
+        "title": "Preparing your puppy for their first grooming visit",
+        "id": 3,
+        "className": ""
+      }
+    ],
+    "heading": {
+      "text": "Helpful `Grooming` Tips",
       "className": "",
-      "cardDateBg": "#f8f9fc",
-      "cardBg": "#ffffff"
-    },
-    "description": {
-      "color": "#4b5563",
-      "className": "",
-      "text": "Coat care tips and updates from our Yorkton grooming lounge."
+      "color": "#1e0c05"
     },
     "section": {
       "bg": "#ffffff",
-      "className": "hidden"
-    },
-    "items": [],
-    "heading": {
-      "text": "`Pet` care `insights`",
-      "className": "",
-      "color": "#141838"
-    }
-  },
-  "services": {
-    "cta": {
-      "text": "#ffffff",
-      "className": "",
-      "label": "Request Your Spaw Date",
-      "href": "#contact",
-      "bg": "#262e6f"
-    },
-    "heading": {
-      "color": "#141838",
-      "className": "",
-      "text": "Luxury `Spaw` Services"
-    },
-    "items": [
-      {
-        "priceLabel": "All Breeds",
-        "description": "Complete one-to-one grooming session including a soothing bath, fluff blow-dry, breed-standard or custom haircut, nail trim, and ear cleaning.",
-        "iconKey": "grooming",
-        "className": "",
-        "ctaLabel": "Book Spaw Date",
-        "title": "Luxury Full Groom",
-        "href": "#contact"
-      },
-      {
-        "href": "#contact",
-        "title": "Boujee Bath & Mini Spaw",
-        "description": "Deep-cleansing luxury bath, conditioning coat treatment, blow-dry, brush-out, and hygiene tidy—including seasonal Student Mini Holiday Spaw Dates.",
-        "className": "",
-        "priceLabel": "Bath & Tidy",
-        "ctaLabel": "Book Spaw Date",
-        "iconKey": "bath"
-      },
-      {
-        "description": "Specialized undercoat release bath, high-velocity blow-out, and gentle deshedding treatment led by large-deshed specialist Kerri-Lynn Larsen.",
-        "iconKey": "scissor",
-        "ctaLabel": "Book Spaw Date",
-        "className": "",
-        "title": "Large Breed Deshedding",
-        "href": "#contact",
-        "priceLabel": "Coat Care"
-      },
-      {
-        "priceLabel": "Add-Ons & More",
-        "description": "Gentle nail trimming, teeth brushing, creative coat styling, and customized sessions—even for unique non-canine companions like pot-belly pigs.",
-        "iconKey": "nail",
-        "title": "Nails, Teeth & Creative Styling",
-        "className": "",
-        "href": "#contact",
-        "ctaLabel": "Inquire Now"
-      }
-    ],
-    "description": {
-      "text": "Every appointment is scheduled one-to-one so your pet enjoys our undivided attention—from refreshing Boujee Baths to breed-standard haircuts and creative styling.",
-      "color": "#4b5563",
       "className": ""
     },
-    "section": {
-      "className": "",
-      "bg": "#ffffff"
-    },
     "styling": {
-      "priceColor": "#262e6f",
-      "cardBg": "#f8f9fc",
-      "titleColor": "#141838",
-      "cardBorder": "#e5e7eb",
-      "iconColor": "#c19034",
+      "className": "",
+      "cardDateText": "#625b5b",
+      "cardTitle": "#1e0c05",
+      "cardDateBg": "#faf3ec",
+      "cardBg": "#ffffff"
+    },
+    "description": {
+      "color": "#625b5b",
+      "text": "Tips from Sophie and our team to keep your pet's coat healthy between visits.",
       "className": ""
     }
   }
